@@ -11,3 +11,6 @@ Meie veebileht tutvustab külastajale jalgpallimeeskonda nimega Team Helm, mille
 * Karl Erik Ott - Koostas galerii ja KKK vahelehe, tegeles mängijate lehe piltide töötlemisega
 * Kristofer Johan Arro - Koostas esilehe, statistika vahelehe, mängijate vahelehe, navigatsiooniriba
 * Robin Sova - Ei osalenud
+
+# Repo
+https://github.com/KristoferArro/teamhelm
