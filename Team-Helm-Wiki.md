@@ -8,8 +8,8 @@ Meie veebileht tutvustab külastajale jalgpallimeeskonda nimega Team Helm, mille
 * Robin Sova
 
 # Tööjaotus
-* Karl Erik Ott - Koostas galerii ja KKK vahelehe, tegeles mängijate lehe piltide töötlemisega
-* Kristofer Johan Arro - Koostas esilehe, statistika vahelehe, mängijate vahelehe, navigatsiooniriba
+* Karl Erik Ott - Koostas galerii ja KKK vahelehe, tegeles mängijate lehe piltide töötlemisega, koostas GitHubi projekti Wiki, parandas CSS/HTML erroreid
+* Kristofer Johan Arro - Koostas esilehe, statistika vahelehe, mängijate vahelehe, navigatsiooniriba, parandas CSS/HTML erroreid
 * Robin Sova - Ei osalenud
 
 # Repo
